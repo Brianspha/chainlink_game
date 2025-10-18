@@ -7,7 +7,7 @@
         "@nomicfoundation/hardhat-ethers": "^3.0.5",
         "@openzeppelin/hardhat-upgrades": "^3.0.5",
         "ds-test": "https://github.com/dapphub/ds-test",
-        "ethers": "^6.11.1",
+        "ethers": "^6.12.1",
         "forge-std": "github:foundry-rs/forge-std#v1.7.6",
         "ts-node": "^10.9.2",
         "typescript": "^5.4.2"
